@@ -1,0 +1,151 @@
+Order ID,Order Date,Product,Category,Quantity,Unit Price,Sales,Cost,Profit,Region,Customer Segment,Payment Method
+ORD0052,2026-01-01,Bookshelf,Furniture,3,6100,18300,12100.23,6199.77,Madurai,Small Business,Card
+ORD0057,2026-01-03,Electric Kettle,Home Appliances,2,1250,2500,1778.02,721.98,Chennai,Small Business,Card
+ORD0003,2026-01-04,Mixer,Home Appliances,5,3200,16000,10170.2,5829.8,Coimbatore,Corporate,Cash
+ORD0118,2026-01-05,Study Table,Furniture,4,7750,31000,19563.04,11436.96,Trichy,Small Business,Card
+ORD0085,2026-01-08,Study Table,Furniture,3,7400,22200,13672.71,8527.29,Salem,Individual,Net Banking
+ORD0022,2026-01-17,Laptop,Electronics,1,60100,60100,37609.88,22490.12,Madurai,Individual,Card
+ORD0042,2026-01-21,Office Chair,Furniture,3,5450,16350,12422.67,3927.33,Madurai,Individual,Card
+ORD0039,2026-01-23,T-Shirt,Clothing,4,400,1600,1193.4,406.6,Chennai,Small Business,Card
+ORD0005,2026-01-23,Headphones,Electronics,5,3400,17000,10759.35,6240.65,Trichy,Corporate,UPI
+ORD0013,2026-01-25,T-Shirt,Clothing,5,450,2250,1527.1,722.9,Chennai,Individual,Card
+ORD0087,2026-01-27,Jeans,Clothing,4,1650,6600,4277.72,2322.28,Madurai,Small Business,UPI
+ORD0147,2026-01-27,Electric Kettle,Home Appliances,4,1950,7800,5878.24,1921.76,Madurai,Corporate,Net Banking
+ORD0088,2026-01-28,Keyboard,Electronics,1,1450,1450,1008.34,441.66,Coimbatore,Individual,Net Banking
+ORD0030,2026-02-01,T-Shirt,Clothing,5,350,1750,1272.5,477.5,Madurai,Individual,UPI
+ORD0035,2026-02-07,Keyboard,Electronics,5,1650,8250,6428.55,1821.45,Salem,Individual,Net Banking
+ORD0126,2026-02-08,Jacket,Clothing,1,2550,2550,1717.85,832.15,Coimbatore,Individual,Cash
+ORD0007,2026-02-10,Laptop,Electronics,2,58900,117800,86537.5,31262.5,Coimbatore,Individual,Cash
+ORD0091,2026-02-11,Mobile,Electronics,2,28000,56000,35444.04,20555.96,Coimbatore,Individual,Card
+ORD0145,2026-02-13,Jeans,Clothing,4,1100,4400,2611.08,1788.92,Chennai,Small Business,UPI
+ORD0144,2026-02-18,Electric Kettle,Home Appliances,4,2200,8800,5805.76,2994.24,Madurai,Small Business,Net Banking
+ORD0099,2026-02-23,Keyboard,Electronics,4,1250,5000,3233.32,1766.68,Coimbatore,Small Business,Cash
+ORD0037,2026-02-24,Headphones,Electronics,2,1850,3700,2341.7,1358.3,Salem,Individual,Net Banking
+ORD0120,2026-02-24,Electric Kettle,Home Appliances,4,1200,4800,3603.2,1196.8,Coimbatore,Small Business,Net Banking
+ORD0139,2026-02-25,Electric Kettle,Home Appliances,3,2100,6300,4300.68,1999.32,Trichy,Corporate,Card
+ORD0047,2026-03-01,Fan,Home Appliances,3,3500,10500,8062.41,2437.59,Madurai,Individual,Net Banking
+ORD0127,2026-03-05,T-Shirt,Clothing,1,650,650,411.38,238.62,Trichy,Small Business,Net Banking
+ORD0050,2026-03-05,Jeans,Clothing,3,1000,3000,2113.89,886.11,Madurai,Corporate,Net Banking
+ORD0086,2026-03-06,Laptop,Electronics,3,56150,168450,121197.0,47253.0,Trichy,Individual,UPI
+ORD0001,2026-03-13,Laptop,Electronics,3,60950,182850,115008.69,67841.31,Chennai,Corporate,UPI
+ORD0136,2026-03-16,Study Table,Furniture,5,6350,31750,18433.0,13317.0,Coimbatore,Corporate,Net Banking
+ORD0055,2026-03-17,Bookshelf,Furniture,2,4450,8900,6597.68,2302.32,Chennai,Individual,Card
+ORD0062,2026-03-20,Mobile,Electronics,2,15850,31700,20814.44,10885.56,Coimbatore,Individual,Cash
+ORD0131,2026-03-21,Electric Kettle,Home Appliances,5,1950,9750,6472.3,3277.7,Trichy,Corporate,UPI
+ORD0112,2026-03-21,Mixer,Home Appliances,2,4100,8200,5428.36,2771.64,Chennai,Small Business,Net Banking
+ORD0036,2026-03-22,Study Table,Furniture,2,5350,10700,6996.78,3703.22,Trichy,Corporate,Net Banking
+ORD0015,2026-03-22,Headphones,Electronics,1,3350,3350,2139.65,1210.35,Trichy,Individual,Net Banking
+ORD0019,2026-03-26,Mobile,Electronics,4,15250,61000,46931.56,14068.44,Madurai,Corporate,Cash
+ORD0098,2026-04-03,Fan,Home Appliances,4,3850,15400,11753.52,3646.48,Salem,Small Business,Cash
+ORD0051,2026-04-09,Electric Kettle,Home Appliances,3,1500,4500,3108.96,1391.04,Trichy,Corporate,Cash
+ORD0063,2026-04-16,Electric Kettle,Home Appliances,4,1750,7000,4642.08,2357.92,Trichy,Small Business,UPI
+ORD0078,2026-04-19,T-Shirt,Clothing,3,700,2100,1294.38,805.62,Madurai,Small Business,Net Banking
+ORD0134,2026-04-19,T-Shirt,Clothing,4,400,1600,957.32,642.68,Salem,Individual,UPI
+ORD0143,2026-04-21,Laptop,Electronics,5,58750,293750,212724.35,81025.65,Trichy,Small Business,Card
+ORD0104,2026-04-26,Study Table,Furniture,5,4650,23250,15382.15,7867.85,Chennai,Small Business,UPI
+ORD0093,2026-04-30,Study Table,Furniture,4,8100,32400,19253.24,13146.76,Madurai,Corporate,Card
+ORD0061,2026-05-01,Study Table,Furniture,1,10100,10100,7299.36,2800.64,Madurai,Small Business,Net Banking
+ORD0130,2026-05-01,Laptop,Electronics,4,49750,199000,120041.6,78958.4,Salem,Individual,Cash
+ORD0043,2026-05-02,Headphones,Electronics,5,3800,19000,13868.0,5132.0,Coimbatore,Individual,Cash
+ORD0116,2026-05-06,Headphones,Electronics,3,3450,10350,6894.51,3455.49,Salem,Small Business,Card
+ORD0060,2026-05-07,Mixer,Home Appliances,4,4150,16600,11122.24,5477.76,Madurai,Corporate,Cash
+ORD0044,2026-05-08,Mobile,Electronics,4,20500,82000,60716.64,21283.36,Madurai,Individual,UPI
+ORD0058,2026-05-08,Bookshelf,Furniture,4,5800,23200,13689.0,9511.0,Chennai,Small Business,Card
+ORD0067,2026-05-14,Keyboard,Electronics,4,900,3600,2218.84,1381.16,Trichy,Small Business,Card
+ORD0094,2026-05-17,Mixer,Home Appliances,2,3500,7000,4966.68,2033.32,Coimbatore,Individual,UPI
+ORD0097,2026-05-18,Mobile,Electronics,5,26700,133500,102816.0,30684.0,Salem,Individual,Card
+ORD0125,2026-05-20,Bookshelf,Furniture,5,4800,24000,16328.6,7671.4,Coimbatore,Small Business,Cash
+ORD0026,2026-05-23,Bookshelf,Furniture,2,5350,10700,7108.82,3591.18,Trichy,Individual,UPI
+ORD0046,2026-05-23,Office Chair,Furniture,2,7700,15400,10159.28,5240.72,Chennai,Small Business,Net Banking
+ORD0119,2026-06-03,Keyboard,Electronics,3,2200,6600,5131.71,1468.29,Trichy,Corporate,Net Banking
+ORD0115,2026-06-03,Mixer,Home Appliances,1,4200,4200,2808.69,1391.31,Chennai,Individual,Net Banking
+ORD0034,2026-06-03,Study Table,Furniture,2,9550,19100,13643.86,5456.14,Trichy,Small Business,UPI
+ORD0129,2026-06-04,Bookshelf,Furniture,4,2900,11600,8837.76,2762.24,Trichy,Individual,Card
+ORD0095,2026-06-05,Study Table,Furniture,4,8150,32600,19718.8,12881.2,Trichy,Small Business,Cash
+ORD0081,2026-06-06,Headphones,Electronics,4,2600,10400,7470.92,2929.08,Salem,Small Business,Cash
+ORD0150,2026-06-08,T-Shirt,Clothing,3,450,1350,972.72,377.28,Madurai,Small Business,UPI
+ORD0048,2026-06-10,Laptop,Electronics,4,57250,229000,148652.48,80347.52,Trichy,Corporate,UPI
+ORD0033,2026-06-11,Keyboard,Electronics,5,1750,8750,6064.15,2685.85,Madurai,Individual,Net Banking
+ORD0141,2026-06-14,Fan,Home Appliances,1,3200,3200,2431.53,768.47,Salem,Individual,UPI
+ORD0109,2026-06-14,Jacket,Clothing,4,3200,12800,8589.68,4210.32,Coimbatore,Corporate,Card
+ORD0096,2026-06-15,Mixer,Home Appliances,1,3700,3700,2804.17,895.83,Salem,Small Business,UPI
+ORD0124,2026-06-17,Headphones,Electronics,1,2000,2000,1523.85,476.15,Trichy,Individual,Card
+ORD0113,2026-06-18,Jacket,Clothing,4,3700,14800,10507.52,4292.48,Salem,Small Business,Net Banking
+ORD0111,2026-06-19,Mixer,Home Appliances,5,2200,11000,8503.8,2496.2,Chennai,Small Business,UPI
+ORD0004,2026-06-22,Jeans,Clothing,2,1100,2200,1697.18,502.82,Chennai,Individual,Cash
+ORD0025,2026-06-23,Fan,Home Appliances,1,1950,1950,1154.64,795.36,Chennai,Individual,Card
+ORD0122,2026-06-30,Electric Kettle,Home Appliances,2,2100,4200,2945.94,1254.06,Coimbatore,Corporate,Card
+ORD0008,2026-07-01,Jeans,Clothing,3,1900,5700,3491.43,2208.57,Coimbatore,Corporate,Net Banking
+ORD0137,2026-07-03,Office Chair,Furniture,1,7700,7700,4668.98,3031.02,Coimbatore,Corporate,Net Banking
+ORD0132,2026-07-09,Fan,Home Appliances,3,3100,9300,5454.84,3845.16,Coimbatore,Small Business,Cash
+ORD0072,2026-07-12,Laptop,Electronics,5,49950,249750,178688.5,71061.5,Trichy,Corporate,Card
+ORD0009,2026-07-14,Mobile,Electronics,2,25650,51300,31430.5,19869.5,Madurai,Corporate,Card
+ORD0064,2026-07-19,Electric Kettle,Home Appliances,3,900,2700,1727.25,972.75,Trichy,Corporate,Card
+ORD0065,2026-07-19,Mixer,Home Appliances,4,2650,10600,7177.56,3422.44,Madurai,Corporate,Cash
+ORD0066,2026-07-21,Study Table,Furniture,5,6100,30500,20948.15,9551.85,Salem,Corporate,UPI
+ORD0121,2026-07-22,Jacket,Clothing,1,2400,2400,1861.41,538.59,Madurai,Individual,UPI
+ORD0020,2026-07-24,Bookshelf,Furniture,2,6900,13800,9971.74,3828.26,Madurai,Small Business,Cash
+ORD0028,2026-07-25,Study Table,Furniture,4,10700,42800,26653.68,16146.32,Chennai,Individual,Cash
+ORD0010,2026-07-25,T-Shirt,Clothing,1,500,500,370.5,129.5,Madurai,Individual,Card
+ORD0101,2026-07-26,Jeans,Clothing,1,1400,1400,1083.65,316.35,Salem,Individual,Cash
+ORD0105,2026-08-01,Study Table,Furniture,5,8200,41000,29564.4,11435.6,Trichy,Small Business,Card
+ORD0138,2026-08-04,Mobile,Electronics,1,18750,18750,11350.34,7399.66,Salem,Individual,UPI
+ORD0068,2026-08-04,Electric Kettle,Home Appliances,4,1400,5600,3559.64,2040.36,Madurai,Individual,Cash
+ORD0040,2026-08-07,T-Shirt,Clothing,4,900,3600,2485.2,1114.8,Salem,Individual,UPI
+ORD0090,2026-08-08,Electric Kettle,Home Appliances,3,1600,4800,3609.75,1190.25,Madurai,Corporate,UPI
+ORD0149,2026-08-08,T-Shirt,Clothing,5,550,2750,1719.4,1030.6,Salem,Corporate,UPI
+ORD0024,2026-08-09,Electric Kettle,Home Appliances,1,1200,1200,719.26,480.74,Madurai,Small Business,Cash
+ORD0049,2026-08-12,Fan,Home Appliances,3,2400,7200,4239.93,2960.07,Chennai,Corporate,Card
+ORD0053,2026-08-15,Fan,Home Appliances,3,3700,11100,7470.27,3629.73,Coimbatore,Corporate,Cash
+ORD0059,2026-08-15,Fan,Home Appliances,5,3450,17250,12059.3,5190.7,Salem,Corporate,Cash
+ORD0108,2026-08-17,Jacket,Clothing,4,3350,13400,10090.88,3309.12,Salem,Small Business,Net Banking
+ORD0082,2026-08-21,Jeans,Clothing,5,2050,10250,6623.1,3626.9,Madurai,Small Business,Net Banking
+ORD0075,2026-08-24,Mixer,Home Appliances,3,3150,9450,6682.26,2767.74,Coimbatore,Small Business,Card
+ORD0045,2026-08-24,Mixer,Home Appliances,2,3300,6600,4091.44,2508.56,Madurai,Small Business,Card
+ORD0014,2026-08-28,Fan,Home Appliances,4,2000,8000,5250.6,2749.4,Salem,Small Business,UPI
+ORD0128,2026-08-30,Fan,Home Appliances,1,2950,2950,2109.15,840.85,Chennai,Corporate,Net Banking
+ORD0070,2026-08-31,Office Chair,Furniture,2,7450,14900,9352.86,5547.14,Chennai,Corporate,Card
+ORD0110,2026-08-31,Mixer,Home Appliances,1,3100,3100,1995.27,1104.73,Trichy,Small Business,Card
+ORD0140,2026-09-03,Headphones,Electronics,1,4100,4100,2427.88,1672.12,Trichy,Small Business,UPI
+ORD0148,2026-09-04,T-Shirt,Clothing,5,800,4000,2490.2,1509.8,Coimbatore,Individual,Net Banking
+ORD0103,2026-09-06,Jacket,Clothing,3,1900,5700,3805.44,1894.56,Chennai,Individual,Card
+ORD0102,2026-09-13,Mixer,Home Appliances,5,2400,12000,7828.25,4171.75,Trichy,Individual,Card
+ORD0002,2026-09-16,Mixer,Home Appliances,1,1850,1850,1153.9,696.1,Salem,Individual,Card
+ORD0107,2026-09-17,Headphones,Electronics,3,3850,11550,8857.11,2692.89,Madurai,Individual,Net Banking
+ORD0016,2026-09-17,Bookshelf,Furniture,3,3150,9450,7071.75,2378.25,Salem,Individual,Card
+ORD0031,2026-09-18,Fan,Home Appliances,2,3450,6900,4080.5,2819.5,Chennai,Individual,UPI
+ORD0079,2026-09-22,Jacket,Clothing,3,3700,11100,7671.87,3428.13,Coimbatore,Individual,Card
+ORD0084,2026-09-26,Electric Kettle,Home Appliances,5,2050,10250,7947.05,2302.95,Salem,Small Business,UPI
+ORD0142,2026-09-29,Study Table,Furniture,4,8650,34600,26950.84,7649.16,Madurai,Small Business,Cash
+ORD0083,2026-10-02,Office Chair,Furniture,2,8100,16200,10418.38,5781.62,Coimbatore,Individual,Card
+ORD0027,2026-10-04,Fan,Home Appliances,1,2100,2100,1491.9,608.1,Chennai,Individual,Card
+ORD0100,2026-10-09,Electric Kettle,Home Appliances,4,1950,7800,5793.16,2006.84,Chennai,Small Business,UPI
+ORD0135,2026-10-11,T-Shirt,Clothing,5,450,2250,1397.35,852.65,Coimbatore,Corporate,Card
+ORD0029,2026-10-12,Keyboard,Electronics,4,1100,4400,2803.0,1597.0,Trichy,Individual,Card
+ORD0146,2026-10-15,T-Shirt,Clothing,1,750,750,522.97,227.03,Salem,Small Business,UPI
+ORD0018,2026-10-18,Headphones,Electronics,2,3150,6300,3726.98,2573.02,Chennai,Individual,Cash
+ORD0077,2026-10-19,Headphones,Electronics,2,4050,8100,5913.78,2186.22,Salem,Corporate,Cash
+ORD0032,2026-10-19,Mobile,Electronics,1,22300,22300,17133.52,5166.48,Coimbatore,Corporate,UPI
+ORD0023,2026-10-20,Jacket,Clothing,2,3050,6100,4195.86,1904.14,Salem,Small Business,Card
+ORD0041,2026-10-26,Mobile,Electronics,1,25950,25950,19382.55,6567.45,Salem,Individual,Cash
+ORD0012,2026-10-27,Office Chair,Furniture,5,8250,41250,28371.55,12878.45,Trichy,Corporate,Cash
+ORD0021,2026-10-29,Mobile,Electronics,1,17750,17750,11495.2,6254.8,Salem,Individual,Card
+ORD0076,2026-10-31,Jacket,Clothing,4,3200,12800,8614.08,4185.92,Madurai,Small Business,Card
+ORD0092,2026-11-01,Mobile,Electronics,4,12050,48200,32298.84,15901.16,Trichy,Small Business,UPI
+ORD0017,2026-11-03,T-Shirt,Clothing,5,750,3750,2863.85,886.15,Madurai,Small Business,UPI
+ORD0106,2026-11-03,Fan,Home Appliances,4,2250,9000,5563.08,3436.92,Salem,Corporate,Card
+ORD0073,2026-11-04,Mobile,Electronics,3,14600,43800,32852.58,10947.42,Chennai,Corporate,UPI
+ORD0089,2026-11-07,Mobile,Electronics,5,15000,75000,54966.65,20033.35,Salem,Corporate,Card
+ORD0071,2026-11-07,Fan,Home Appliances,3,2600,7800,4785.75,3014.25,Chennai,Individual,Net Banking
+ORD0006,2026-11-13,Mixer,Home Appliances,3,3550,10650,7943.64,2706.36,Madurai,Corporate,Card
+ORD0117,2026-11-14,Office Chair,Furniture,5,4000,20000,15083.35,4916.65,Coimbatore,Small Business,Card
+ORD0123,2026-11-18,Jacket,Clothing,2,3800,7600,5362.94,2237.06,Chennai,Small Business,Cash
+ORD0056,2026-11-19,Fan,Home Appliances,4,2000,8000,5303.12,2696.88,Salem,Individual,Cash
+ORD0114,2026-11-20,Fan,Home Appliances,5,1900,9500,5640.0,3860.0,Madurai,Individual,UPI
+ORD0038,2026-11-21,Jacket,Clothing,3,2150,6450,4003.65,2446.35,Madurai,Corporate,Cash
+ORD0054,2026-11-21,Bookshelf,Furniture,3,3000,9000,6147.81,2852.19,Salem,Small Business,UPI
+ORD0011,2026-11-26,T-Shirt,Clothing,4,850,3400,2241.04,1158.96,Trichy,Individual,Net Banking
+ORD0133,2026-11-27,Study Table,Furniture,3,5750,17250,11883.42,5366.58,Madurai,Individual,Cash
+ORD0080,2026-11-27,Electric Kettle,Home Appliances,2,1750,3500,2513.42,986.58,Trichy,Small Business,UPI
+ORD0074,2026-11-28,Jacket,Clothing,3,2850,8550,5076.93,3473.07,Madurai,Individual,Cash
+ORD0069,2026-11-30,Laptop,Electronics,2,50950,101900,72351.94,29548.06,Chennai,Individual,Card
