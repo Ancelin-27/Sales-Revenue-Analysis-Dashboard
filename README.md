@@ -53,3 +53,29 @@ Run this command in the terminal:
 
 ```bash
 pip install streamlit pandas plotly openpyxl
+
+### 3. Open the Project
+
+Open the project folder in Visual Studio Code.
+
+### 4. Run the Application
+
+Run this command in the terminal:
+streamlit run app.py
+
+### 5. View the Dashboard
+Open the localhost URL displayed in the terminal to access the dashboard.
+
+### 🎯 Expected Outcome
+
+An interactive dashboard that helps users monitor sales performance, understand revenue and profit trends, and generate useful business insights through visualizations and filters.
+### 📚 Learning Outcomes
+
+Learned data analysis using Pandas.
+Gained practical experience with Python and Streamlit.
+Created interactive charts using Plotly.
+Understood KPI tracking and business data visualization.
+Improved knowledge of dashboard development.
+
+### 📝 Conclusion
+This project provided practical experience in Python programming, data analysis, and visualization. It demonstrates how interactive dashboards can help users understand sales data and make better business decisions.
